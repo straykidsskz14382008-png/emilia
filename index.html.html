@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Emilia Mernes | Fan Page</title>
+
+<link href="foto8.png.jpg" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0a0a0a;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* NAV */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,0.85);
+    padding:15px;
+    z-index:1000;
+    backdrop-filter:blur(10px);
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+    font-weight:500;
+}
+
+nav a:hover{
+    color:#ff4fa3;
+}
+
+/* HEADER */
+
+header{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+    url('fotoportada.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:6rem;
+    color:#ff4fa3;
+    text-shadow:0 0 30px #ff4fa3;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:1.3rem;
+    max-width:700px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    background:#ff4fa3;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    background:#ff238a;
+}
+
+/* SECTIONS */
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    color:#ff4fa3;
+    margin-bottom:50px;
+}
+
+/* VIDA */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:25px;
+}
+
+.about p{
+    line-height:1.9;
+    margin-bottom:20px;
+}
+
+/* CARDS */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#161616;
+    border-radius:25px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #ff4fa3;
+}
+
+.card img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#ff4fa3;
+}
+
+/* GALERIA */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+
+/* ESTADIOS */
+
+.stadium{
+    background:#161616;
+    padding:25px;
+    border-left:5px solid #ff4fa3;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.socials a{
+    color:#ff4fa3;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:1.1rem;
+}
+
+footer p{
+    margin-top:20px;
+    color:#bbb;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:3.5rem;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+nav ul{
+    gap:15px;
+}
+
+}
+
+
+
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#vida">Vida</a></li>
+<li><a href="#albums">Álbumes</a></li>
+<li><a href="#spotify">Spotify</a></li>
+<li><a href="#galeria">Galería</a></li>
+<li><a href="#videos">Videos</a></li>
+<li><a href="#estadios">Shows</a></li>
+<li><a href="#outfits">Outfits</a></li>
+</ul>
+</nav>
+
+
+
+<!-- HEADER -->
+
+<header id="inicio">
+
+<div class="hero">
+
+<div>
+
+<h1>EMILIA MERNES</h1>
+
+<p>
+Cantante, actriz y compositora argentina reconocida mundialmente por su estilo pop urbano, shows impactantes y estética icónica.
+</p>
+
+<a href="#albums" class="btn">Explorar</a>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- VIDA -->
+
+<section id="vida">
+
+<h2 class="section-title">Su Vida Personal</h2>
+
+<div class="about">
+
+<img src="foto9.png.jpg">
+
+<div>
+
+<h2>Información Personal</h2>
+
+<p>
+Nombre completo: María Emilia Mernes Rueda
+</p>
+
+<p>
+Nacimiento: 29 de octubre de 1996
+</p>
+
+<p>
+Lugar de nacimiento: Nogoyá, Entre Ríos, Argentina
+</p>
+
+<p>
+Profesión: Cantante, compositora, actriz y modelo
+</p>
+
+<p>
+Géneros: Pop urbano, reggaetón y latin pop
+</p>
+
+<h2>Su Pareja</h2>
+
+<p>
+Desde 2021 mantiene una relación con el cantante argentino Duki.
+</p>
+
+<p>
+Son una de las parejas más famosas de la música urbana latina.
+</p>
+
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ALBUMS -->
+
+<section id="albums">
+
+<h2 class="section-title">Álbumes</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="foto10.png.jpg">
+<div class="card-content">
+<h3>.MP3</h3>
+<p>Álbum pop urbano con estética Y2K y grandes éxitos.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="foto11.png.jpg">
+<div class="card-content">
+<h3>Los Del Espacio</h3>
+<p>Proyecto musical junto a artistas argentinos.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="foto12.png.jpg">
+<div class="card-content">
+<h3>Hits Internacionales</h3>
+<p>Las canciones más escuchadas de Emilia.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- SPOTIFY -->
+
+<section id="spotify">
+
+<h2 class="section-title">Spotify</h2>
+
+<center>
+
+<iframe style="border-radius:12px"
+src="https://open.spotify.com/embed/artist/0AqlFI0tz2DsEoJlKSIiT9?utm_source=generator"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+</iframe>
+
+</center>
+
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria">
+
+<h2 class="section-title">Galería</h2>
+
+<div class="gallery">
+
+<img src="foto13.png.jpg">
+<img src="foto14.png.jpg">
+<img src="foto15.png.jpg">
+<img src="foto16.png.jpg">
+<img src="foto17.png.jpg">
+<img src="foto18.png.jpg">
+
+</div>
+
+</section>
+
+<!-- ESTADIOS -->
+
+<section id="estadios">
+
+<h2 class="section-title">Estadios y Shows</h2>
+
+<div class="stadium">
+<h3>Movistar Arena</h3>
+<p>Shows sold out con miles de fans.</p>
+</div>
+
+<div class="stadium">
+<h3>Lollapalooza Argentina</h3>
+<p>Presentación en uno de los festivales más importantes.</p>
+</div>
+
+<div class="stadium">
+<h3>Latin America Tour</h3>
+<p>Conciertos en varios países de Latinoamérica.</p>
+</div>
+
+<div class="stadium">
+<h3>Festivales Internacionales</h3>
+<p>Shows junto a artistas internacionales.</p>
+</div>
+
+</section>
+
+<!-- OUTFITS -->
+
+<section id="outfits">
+
+<h2 class="section-title">Outfits Más Icónicos</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="foto19.png.jpg">
+<div class="card-content">
+<h3>Look Y2K</h3>
+<p>Uno de los estilos más reconocidos de Emilia.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="foto20.png.jpg">
+<div class="card-content">
+<h3>Tour Outfit</h3>
+<p>Vestuario brillante utilizado en conciertos.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="foto21.png.jpg">
+<div class="card-content">
+<h3>Red Carpet</h3>
+<p>Looks elegantes en premios y eventos.</p>
+</div>
+</div>
+
+</div>
+
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>EMILIA MERNES FAN PAGE</h2>
+
+<div class="socials">
+
+<a href="https://www.instagram.com/emiliamernes/" target="_blank">Instagram</a>
+
+<a href="https://open.spotify.com/artist/0AqlFI0tz2DsEoJlKSIiT9" target="_blank">Spotify</a>
+
+<a href="https://www.youtube.com/" target="_blank">YouTube</a>
+
+</div>
+
+<p>
+Página creada con HTML, CSS y JavaScript.
+</p>
+
+</footer>
+
+<script>
+
+const cards = document.querySelectorAll('.card');
+
+cards.forEach(card=>{
+
+card.addEventListener('mouseenter',()=>{
+
+card.style.transform='translateY(-10px)';
+
+});
+
+card.addEventListener('mouseleave',()=>{
+
+card.style.transform='translateY(0px)';
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
